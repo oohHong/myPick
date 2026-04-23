@@ -5,7 +5,7 @@ export default {
       colors: {
         primary:        '#3182F6',
         'primary-light':'#EBF3FE',
-        bg:             '#F2F4F6',
+        bg:             '#F7F4EF',
         surface:        '#FFFFFF',
       },
       boxShadow: {
@@ -13,7 +13,7 @@ export default {
         nav:  '0 -1px 0 0 #E5E8EB',
       },
       fontFamily: {
-        sans: ['Pretendard', 'Apple SD Gothic Neo', 'sans-serif'],
+        sans: ['Pretendard', 'Apple SD Gothic Neo', '-apple-system', 'sans-serif'],
       },
     },
   },

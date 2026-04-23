@@ -19,6 +19,20 @@ app.get('/health', (req, res) => {
   res.json({ status: 'ok', message: 'MyPick API Server 정상 작동중' });
 });
 
+app.get('/api/geocode', async (req, res) => {
+  const { lat, lon } = req.query;
+  if (!lat || !lon) return res.status(400).json({ error: '위도/경도 필요' });
+  try {
+    const r = await fetch(
+      `https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=ko`
+    );
+    const data = await r.json();
+    res.json(data);
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
 app.use('/api/food', foodRouter);
 app.use('/api/transit', transitRouter);
 app.use('/api/parking', parkingRouter);
