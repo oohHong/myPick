@@ -1,0 +1,19 @@
+# Node.js
+node_modules/
+**/node_modules/
+client/node_modules/
+server/node_modules/
+
+# env
+.env
+.env.*
+
+# build
+dist/
+build/
+
+# log
+*.log
+
+# OS
+.DS_Store
